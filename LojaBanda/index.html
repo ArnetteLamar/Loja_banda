@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Oficial DaWeasel</title>
+  
+  
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <button id="toggle-theme" class="btn-primary">🌙escuro/claro</button>
+
+      <div class="container header-inner">
+        <h1 class="logo">Loja Oficial <span class="accent">DaWeasel</span></h1>
+        <div class="header-controls">
+          <label for="category-filter" class="sr-only">Filtrar por categoria</label>
+          <select id="category-filter" class="select-filter">
+            <option value="">Todas as categorias</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <section class="slider">
+      <div class="slides">
+        <img src="img/slide0.jpg" alt="slide0" />
+        <img src="img/slide1.jpg" alt="slide1" />
+        <img src="img/slide2.jpg" alt="slide2" />
+        <img src="img/slide3.jpg" alt="slide3" />
+        <img src="img/slide4.jpg" alt="slide4" />
+        <img src="img/slide5.jpg" alt="slide5" />
+        <img src="img/slide6.jpg" alt="slide6" />
+      </div>
+    </section>
+
+
+    <main class="container main-grid">
+     
+      <section id="products" class="produtos" aria-live="polite"></section>
+
+      <!-- Painel lateral: formulário cálculo -->
+      <aside class="sidebar">
+        <div class="card">
+          <h2>Calcular Valor Total</h2>
+          <form id="calc-form" novalidate>
+            <div class="form-group">
+              <label for="product">Produto</label>
+              <select id="product" required>
+                <option value="">Selecione um produto</option>
+              </select>
+              <div class="invalid" id="product-error" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">Quantidade</label>
+              <input type="number" id="quantity" min="1" value="1" required />
+              <div class="invalid" id="quantity-error" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" class="btn-primary">Calcular</button>
+          </form>
+          <p id="total" class="total-output" aria-live="polite"></p>
+        </div>
+        <div class="card about">
+          <h3>Sobre a loja</h3>
+          <p>Loja de merchandising e discos oficiais da melhor banda Portuguesa.</p>
+        </div>
+      </aside>
+    </main>
+
+   
+    
+
+   
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="lightbox-panel" role="document">
+        <button id="close-lightbox" class="close" aria-label="Fechar">&times;</button>
+        <img id="lightbox-img" src="" alt="" />
+        <div class="lightbox-info">
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+          <p id="lightbox-price" class="price"></p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Siga-nos nas redes sociais</p>
+        <div class="social">
+          <a href="https://www.facebook.com/daweaseloficial/"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.instagram.com/daweaseloficial/"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@DaWeaseloficial" ><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
